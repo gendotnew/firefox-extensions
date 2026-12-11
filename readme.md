@@ -16,6 +16,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 
 - [1Password](https://agilebits.com/onepassword/extensions) - Extension for [1Password app](https://1password.com/). If you want a UI friendly password manager, use it. Otherwise check Bitwarden.
 - [Bitwarden](https://addons.mozilla.org/en-US/firefox/addon/bitwarden-password-manager/) - Secure and free password manager for all of your devices. Source code is available [here](https://github.com/bitwarden/browser/). Note: For more security conscious viewpoint use Bitwarden.
+- [BoBo Speed](https://github.com/crx8-com/bobo-speed) - Free, ad-free, open-source HTML5 video speed controller (0.1x–16x) with Skip Silence, Anti-Reset Speed Lock, 300% audio boost, A-B loop, and customizable shortcuts.
 - [ClearURLs](https://addons.mozilla.org/en-US/firefox/addon/clearurls/) - Automatically remove tracking elements from URLs to help protect your privacy when browsing through the Internet. ClearURL's source code is available [here](https://gitlab.com/KevinRoebert/ClearUrls).
 - [Dark Reader](https://github.com/darkreader/darkreader) - Inverts brightness of web pages and aims to reduce eyestrain while browsing the web.
 - [Decentraleyes](https://github.com/Synzvato/decentraleyes) - Improves privacy by intercepting requests to large third-party CDNs ([more info](https://github.com/Synzvato/decentraleyes/wiki/Simple-Introduction)).
