@@ -31,6 +31,7 @@ _Please read [contribution guidelines](contributing.md) before contributing._
 ## Other
 
 - [Dat-Firefox](https://github.com/sammacbeth/dat-fox) - dat:// protocol as a Firefox webextension.
+- [WinkLingo](https://winklingo.com/en/ext) - Learn English on YouTube and across the web with synced bilingual subtitles, Oxford dictionary lookup, and real movie clip examples.
 
 ## Related
 
